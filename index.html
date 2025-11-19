@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Realistic Ticket Booking System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎟 TicketHub – Online Ticket Booking</h1>
+  <button class="theme-btn" onclick="toggleTheme()">Toggle Theme</button>
+</header>
+
+<section class="login-box">
+  <h2>User Login</h2>
+  <input type="text" id="username" placeholder="Enter your name">
+  <button onclick="loginUser()">Login</button>
+  <p id="loginStatus">Not logged in</p>
+</section>
+
+<section class="movies-section">
+  <h2>Available Movies</h2>
+  <div id="movieList" class="movie-grid"></div>
+</section>
+
+<section class="booking-section">
+  <h2>Book Tickets</h2>
+
+  <label>Select Movie:</label>
+  <select id="movieSelect"></select>
+
+  <label>Number of Tickets:</label>
+  <input type="number" id="ticketCount" min="1" max="10" value="1" oninput="updatePrice()">
+
+  <h3>Total Price: ₹<span id="totalPrice">0</span></h3>
+
+  <button onclick="bookTicket()">Book Now</button>
+
+  <h3>Your Booking History:</h3>
+  <pre id="bookingHistory">No bookings yet...</pre>
+</section>
+
+<footer>
+  <p>© 2025 TicketHub | Made with Singleton Design Pattern</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
